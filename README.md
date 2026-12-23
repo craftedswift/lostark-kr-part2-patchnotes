@@ -1,6 +1,6 @@
 # Lost Ark KR Part 2 patch notes (English)
 
-An unofficial English version of the December 23, 2026 Lost Ark Korea update. It covers all 30 classes, gear, gems and events, and shows old and new numbers on the same line.
+An unofficial English version of the December 23, 2026 Lost Ark Korea update. It has a TL;DR for every class, full changes for all 30 classes with old and new numbers on the same line, and tabs for gear, gems, engravings, cards, endgame and events.
 
 The whole site is `index.html`. There is no build step. To preview it, open the file in a browser.
 
